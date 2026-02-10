@@ -1,0 +1,22 @@
+{
+  "nodes": [
+    {
+      "name": "node-1",
+      "cpu_usage": 82,
+      "memory_usage": 76,
+      "ready": true
+    }
+  ],
+  "pods": [
+    {
+      "name": "checkout-abc",
+      "namespace": "prod",
+      "node": "node-1",
+      "cpu_usage": 300,
+      "cpu_request": 500,
+      "memory_usage": 400,
+      "memory_limit": 1024,
+      "restarts": 2
+    }
+  ]
+}
